@@ -1,5 +1,3 @@
-## Hi there 👋
-
 
 <h1 align="center">♛ Bosila Augusta Mputela ♛</h1>
 
