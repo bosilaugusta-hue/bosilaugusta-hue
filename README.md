@@ -1,5 +1,5 @@
 
-<h1 align="center">♛ Bosila Augusta Mputela ♛</h1>
+<h1 align="center">👑 Bosila Augusta Mputela 👑</h1>
 
 <h3 align="center">
   ✧ Certified Front-end Developer ✧
@@ -86,7 +86,7 @@ For me, technology is not just about writing code. It's also about expressing id
   <img src="https://img.shields.io/badge/Canva-B67AD9?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/UX%2FUI_Design-FF69B4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Design_Systems-583528?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Illustration-E8B4CB?style=for-the-badge&logoColor=583528" />
+  <img src="https://img.shields.io/badge/Illustration-E8B4CB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Prototyping-B67AD9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Visual_Identity-B18B32?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Creative_Direction-FF1493?style=for-the-badge" />
@@ -131,12 +131,6 @@ A collaborative web application featuring an interactive image gallery.
 
 `React` `TypeScript`
 
-### 👑 My Personal Portfolio
-
-My professional and creative universe, designed and developed to reflect my personality, technical skills and artistic identity.
-
-`React` `TypeScript` `Tailwind CSS` `Vite`
-
 ### 🎨 Visual Creations
 
 A collection of creative projects exploring graphic design, visual identity and digital communication.
@@ -173,11 +167,11 @@ I'm currently focused on:
 
 <p align="center">✧ ━━━━━━━ 💎 ━━━━━━━ ✧</p>
 
-## 💌 Let's connect
+## 💎 My creative philosophy
 
-I'm open to creative collaborations, professional opportunities and inspiring digital projects.
+I believe in creating digital experiences that combine functionality, aesthetics and personality.
 
-Discover my portfolio and professional social links in my GitHub profile.
+Every project is an opportunity to learn, innovate and express creativity through technology.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Design_with_Purpose-FF1493?style=for-the-badge" />
@@ -187,7 +181,7 @@ Discover my portfolio and professional social links in my GitHub profile.
 
 <br/>
 
-<h2 align="center">♛</h2>
+<h2 align="center">👑</h2>
 
 <h3 align="center">
   Never stop creating. Never stop shining.
@@ -204,5 +198,3 @@ Discover my portfolio and professional social links in my GitHub profile.
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:583528,35:E8B4CB,70:FF1493,100:D4AF37&height=110&section=footer" width="100%" />
 </p>
-
-
